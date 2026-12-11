@@ -25,6 +25,8 @@ export default function StoreLinks({ onClick }) {
     <a
       key={label}
       href={href}
+      target="_blank"
+      rel="noopener noreferrer"
       onClick={onClick}
       className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full border border-slate-200 bg-white px-3 py-3 text-sm font-semibold text-slate-700 transition hover:border-sky-300 hover:bg-sky-50 hover:text-sky-700"
     >
