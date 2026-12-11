@@ -7,7 +7,7 @@ function Loader() {
       initial={{ opacity: 1 }}
       animate={{ opacity: 0 }}
       transition={{ delay: 1.6, duration: 0.6 }}
-      className="fixed inset-0 z-[999] flex items-center justify-center bg-slate-950 pointer-events-none"
+      className="pointer-events-none fixed inset-0 z-[999] hidden items-center justify-center bg-slate-950 lg:flex"
     >
       <motion.div
         initial={{ scale: 0.85, opacity: 0, y: 20 }}

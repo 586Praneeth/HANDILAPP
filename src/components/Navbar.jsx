@@ -117,6 +117,10 @@ function Navbar() {
         </div>
       </nav>
 
+      <div className="mx-auto grid max-w-sm grid-cols-2 gap-2 px-4 pb-3 sm:gap-3 lg:hidden">
+        <StoreLinks onClick={closeMenu} />
+      </div>
+
       {/* MOBILE NAV */}
       {open && (
         <div
@@ -135,9 +139,6 @@ function Navbar() {
               Careers
             </Link>
 
-            <div className="grid grid-cols-2 gap-3">
-              <StoreLinks onClick={closeMenu} />
-            </div>
           </div>
         </div>
       )}
