@@ -7,7 +7,9 @@ import {
 } from "react-icons/fa6";
 import { Link } from "react-router-dom";
 
-function Footer({ onEarlyAccess }) {
+import StoreLinks from "./StoreLinks";
+
+function Footer() {
   const scrollToTop = () => {
     window.scrollTo({
       top: 0,
@@ -23,24 +25,11 @@ function Footer({ onEarlyAccess }) {
       <div className="absolute -bottom-24 -right-20 h-64 w-64 rounded-full bg-cyan-300/10 blur-3xl" />
 
       <div className="relative mx-auto max-w-[1400px]">
-        {/* EARLY ACCESS CTA */}
         <div className="mb-10 text-center">
-          <h3 className="text-2xl font-bold md:text-3xl">
-            Be among the first to try Handil
-          </h3>
-
-          <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-white/85 md:text-base">
-            Early beta access for Android and iPhone is coming soon. Join now
-            and we’ll notify you when access opens.
-          </p>
-
-          <button
-            type="button"
-            onClick={onEarlyAccess}
-            className="mt-5 rounded-full bg-white px-7 py-3 text-sm font-bold text-blue-600 shadow-lg transition duration-300 hover:-translate-y-0.5 hover:scale-105 hover:bg-cyan-50 md:text-base"
-          >
-            Join Early Access
-          </button>
+          <h2 className="text-2xl font-bold md:text-3xl">Download Handil</h2>
+          <div className="mt-5 flex flex-wrap justify-center gap-3">
+            <StoreLinks />
+          </div>
         </div>
 
         {/* FOOTER NAVIGATION */}
@@ -71,14 +60,6 @@ function Footer({ onEarlyAccess }) {
           >
             How We Work
           </Link>
-
-          <button
-            type="button"
-            onClick={onEarlyAccess}
-            className="transition hover:-translate-y-0.5 hover:text-cyan-200"
-          >
-            Early Access
-          </button>
 
           <a
             href="/#feedback"

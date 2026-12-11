@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import Logo from "./Logo";
+import StoreLinks from "./StoreLinks";
 
 function Navbar() {
   const [open, setOpen] = useState(false);
@@ -75,12 +76,16 @@ function Navbar() {
         </Link>
 
         {/* DESKTOP NAV */}
-        <div className="hidden items-center gap-7 text-sm lg:flex">
+        <div className="hidden items-center gap-4 whitespace-nowrap text-sm lg:flex xl:gap-7">
           {navItems.map((item) => renderNavItem(item))}
         </div>
 
         {/* ACTIONS */}
         <div className="flex shrink-0 items-center gap-2 sm:gap-3">
+          <div className="hidden items-center gap-2 lg:flex">
+            <StoreLinks onClick={closeMenu} />
+          </div>
+
           {/* Hide Careers button on very small screens */}
           <Link
             to="/careers"
@@ -129,6 +134,10 @@ function Navbar() {
             >
               Careers
             </Link>
+
+            <div className="grid grid-cols-2 gap-3">
+              <StoreLinks onClick={closeMenu} />
+            </div>
           </div>
         </div>
       )}

@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import { Route, Routes } from "react-router-dom";
 import Lenis from "lenis";
 
@@ -11,7 +11,6 @@ import FAQ from "./components/FAQ";
 import RewardsFeedback from "./components/RewardsFeedback";
 import Footer from "./components/Footer";
 import Loader from "./components/Loader";
-import EarlyAccessModal from "./components/EarlyAccessModal";
 import ScrollToTop from "./components/ScrollToTop";
 
 import Careers from "./pages/Careers";
@@ -43,16 +42,6 @@ function HomePage() {
 }
 
 function App() {
-  const [showEarlyAccess, setShowEarlyAccess] = useState(false);
-
-  const openEarlyAccess = () => {
-    setShowEarlyAccess(true);
-  };
-
-  const closeEarlyAccess = () => {
-    setShowEarlyAccess(false);
-  };
-
   useEffect(() => {
     window.history.scrollRestoration = "manual";
     window.scrollTo(0, 0);
@@ -146,10 +135,7 @@ function App() {
       </main>
 
       {/* SHOWN ON EVERY PAGE */}
-      <Footer onEarlyAccess={openEarlyAccess} />
-
-      {/* GLOBAL EARLY ACCESS MODAL */}
-      <EarlyAccessModal open={showEarlyAccess} onClose={closeEarlyAccess} />
+      <Footer />
     </div>
   );
 }
